@@ -1,0 +1,47 @@
+﻿КАК ОПУБЛИКОВАТЬ САЙТ НА GITHUB PAGES
+
+1. Распакуйте ZIP через «Извлечь всё». Откройте распакованную папку.
+   Внутри находятся index.html, CSS, JS, папки img и fonts.
+
+2. Войдите на https://github.com и создайте репозиторий кнопкой New.
+   Название, например vladislav-site. Выберите Public и включите README,
+   затем нажмите Create repository.
+
+3. В репозитории выберите Add file → Upload files.
+   Перетащите СОДЕРЖИМОЕ распакованной папки, включая img и fonts.
+   Не загружайте сам ZIP и не загружайте внешнюю папку целиком.
+   index.html должен быть виден сразу в корне репозитория.
+   Нажмите Commit changes и сохраните изменения в main.
+
+4. Откройте Settings → Pages.
+   В разделе Build and deployment задайте
+   Source — Deploy from a branch
+   Branch — main
+   Folder — /(root)
+   Нажмите Save.
+
+5. Дождитесь завершения публикации. Статус можно проверить в Actions.
+   Адрес появится в Settings → Pages. Обычный адрес проекта
+   https://ВАШ-ЛОГИН.github.io/vladislav-site/
+   Это шаблон адреса, замените логин и название репозитория своими.
+
+ОБНОВЛЕНИЕ
+Загрузите изменённые файлы в тот же репозиторий и нажмите Commit changes.
+При необходимости обновите страницу сайта через Ctrl+F5.
+
+ЕСЛИ 404
+Проверьте, что index.html находится в корне main, а в Pages выбраны
+main и /(root). Проверьте успешное завершение публикации в Actions.
+
+О САЙТЕ
+Сборка и Node.js для публикации не требуются.
+Все изображения, шрифты и анимации включены в архив.
+.nojekyll отключает ненужную обработку Jekyll. Если браузерный загрузчик
+не перенёс этот скрытый файл, его можно создать через Add file → Create new file.
+В текущей версии форма открывает Telegram с подготовленным текстом.
+Посетитель сам нажимает «Отправить» в чате.
+Публичные контакты и ссылка на промо находятся в site-config.js.
+
+ОФИЦИАЛЬНАЯ ИНСТРУКЦИЯ GITHUB
+https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+https://docs.github.com/en/pages/getting-started-with-github-pages/troubleshooting-404-errors-for-github-pages-sites
