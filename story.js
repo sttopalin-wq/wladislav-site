@@ -312,6 +312,10 @@ function resizeStory(event) {
   const savedProgress = lastProgress;
   pinned = !reducedMotion.matches && innerHeight >= 620;
   story.classList.toggle('is-pinned', pinned);
+  story.style.removeProperty('height');
+  if (pinned) {
+    story.style.height = story.offsetHeight + 'px';
+  }
   scrollRange = Math.max(1, story.offsetHeight - stage.offsetHeight);
   if (!pinned) {
     carriage.classList.remove('is-riding');
